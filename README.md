@@ -1,38 +1,39 @@
-# AWS SAA Study - Free Practice Exam App
+# CompTIA Security+ Study - Free Practice Exam App
 
-A free, open-source study app for the AWS Certified Solutions Architect Associate (SAA-C03) exam. Practice with 300 exam-style questions across all 4 exam domains.
+A free, open-source study app for the CompTIA Security+ (SY0-701) exam. Practice with 300 exam-style questions across all 5 exam domains.
 
 ## Features
 
 - 300 exam-style practice questions
-- 10 categories covering all SAA-C03 domains
-- 3 study modes: Drill (10 Qs), Practice Exam (65 Qs), Review (Wrong Answers)
+- 10 categories covering all SY0-701 domains
+- 3 study modes: Drill (10 Qs), Practice Exam (90 Qs), Review (Wrong Answers)
 - Bilingual EN/JA interface with one-click switching
 - Hint system for quick reference
 - Progress tracking with category performance breakdown
-- SAA-C03 score estimation (720/1000 passing threshold)
+- SY0-701 score estimation (750/900 passing threshold)
 - Dark theme, mobile-responsive
 - No registration required -- 100% free
 
 ## Exam Domains Covered
 
-1. Design Resilient Architectures (30%)
-2. Design High-Performing Architectures (28%)
-3. Design Secure Architectures (24%)
-4. Design Cost-Optimized Architectures (18%)
+1. General Security Concepts (12%)
+2. Threats, Vulnerabilities, and Mitigations (22%)
+3. Security Architecture (18%)
+4. Security Operations (28%)
+5. Security Program Management and Oversight (20%)
 
 ## Categories
 
-- Design Resilient Architectures (30 Qs)
-- Design High-Performing Architectures (30 Qs)
-- Design Secure Architectures (30 Qs)
-- Design Cost-Optimized Architectures (30 Qs)
-- EC2 & Compute (30 Qs)
-- S3 & Storage (30 Qs)
-- VPC & Networking (30 Qs)
-- RDS & Databases (30 Qs)
-- IAM & Security (30 Qs)
-- Monitoring & Logging (30 Qs)
+- General Security Concepts (30 Qs)
+- Threats & Vulnerabilities (30 Qs)
+- Cryptography (30 Qs)
+- Identity & Access Management (30 Qs)
+- Network Security (30 Qs)
+- Cloud & Hybrid Security (30 Qs)
+- Security Operations (30 Qs)
+- Incident Response (30 Qs)
+- Risk & Compliance (30 Qs)
+- Security Architecture (30 Qs)
 
 ## Tech Stack
 
@@ -45,8 +46,8 @@ A free, open-source study app for the AWS Certified Solutions Architect Associat
 Visit the live app or run locally:
 
 ```bash
-git clone https://github.com/happytown-s/aws-saa-study.git
-cd aws-saa-study
+git clone https://github.com/happytown-s/comptia-secplus-study.git
+cd comptia-secplus-study
 npm install
 npm run dev
 ```
