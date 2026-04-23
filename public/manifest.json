@@ -1,0 +1,9 @@
+{
+  "name": "CompTIA Security+ Study",
+  "short_name": "Security+",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#1a1a2e",
+  "description": "CompTIA Security+ SY0-701 Practice"
+}
